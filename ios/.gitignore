@@ -1,0 +1,14 @@
+# 构建时由 scripts/embed-web.sh 从仓库根目录 web/ 复制而来，不提交。
+AionControl/Web/
+
+# 由 `xcodegen generate` 生成，不提交。
+AionControl.xcodeproj/
+AionControl/Info.plist
+
+# Xcode / macOS 本地产物。
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.xcresult
+.DS_Store

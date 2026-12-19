@@ -1,0 +1,15 @@
+{
+  "name": "aion-control",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "埃安车控 — 自用 AION RT 2025 纯电车控（PWA + iOS WKWebView 壳）",
+  "scripts": {
+    "preview": "node tools/serve.mjs",
+    "shots": "node tools/screenshots.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}

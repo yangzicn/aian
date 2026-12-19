@@ -1,0 +1,21 @@
+# 依赖与本地工具
+node_modules/
+.tools/
+.secrets/
+.env
+*.log
+
+# 构建产物
+build/
+DerivedData/
+*.ipa
+*.xcarchive
+*.xcresult
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 本地截图/诊断的临时文件（正式截图在 docs/screenshots/ 下）
+docs/screenshots/debug-*.png
+docs/screenshots/smoke-fail-*.png

@@ -1,0 +1,132 @@
+{
+  "screens": {
+    "home": {
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "scrollHeight": 1224,
+      "overflow": [
+        {
+          "cls": "ambient-glow ambient-glow--b",
+          "right": 590,
+          "w": 360
+        },
+        {
+          "cls": "ambient-glow ambient-glow--c",
+          "right": 471,
+          "w": 440
+        }
+      ],
+      "zeroSizeActions": [],
+      "title": "埃安车控",
+      "screenText": "AION RT 2025",
+      "tabbarHidden": false
+    },
+    "control": {
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "scrollHeight": 1325,
+      "overflow": [
+        {
+          "cls": "ambient-glow ambient-glow--b",
+          "right": 590,
+          "w": 360
+        },
+        {
+          "cls": "ambient-glow ambient-glow--c",
+          "right": 471,
+          "w": 440
+        }
+      ],
+      "zeroSizeActions": [],
+      "title": "埃安车控",
+      "screenText": "远程控车",
+      "tabbarHidden": false
+    },
+    "car": {
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "scrollHeight": 1192,
+      "overflow": [
+        {
+          "cls": "ambient-glow ambient-glow--b",
+          "right": 590,
+          "w": 360
+        },
+        {
+          "cls": "ambient-glow ambient-glow--c",
+          "right": 471,
+          "w": 440
+        }
+      ],
+      "zeroSizeActions": [],
+      "title": "埃安车控",
+      "screenText": "爱车",
+      "tabbarHidden": false
+    },
+    "energy": {
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "scrollHeight": 1239,
+      "overflow": [
+        {
+          "cls": "ambient-glow ambient-glow--b",
+          "right": 590,
+          "w": 360
+        },
+        {
+          "cls": "ambient-glow ambient-glow--c",
+          "right": 471,
+          "w": 440
+        }
+      ],
+      "zeroSizeActions": [],
+      "title": "埃安车控",
+      "screenText": "能耗与行程",
+      "tabbarHidden": true
+    },
+    "me": {
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "scrollHeight": 1098,
+      "overflow": [
+        {
+          "cls": "ambient-glow ambient-glow--b",
+          "right": 590,
+          "w": 360
+        },
+        {
+          "cls": "ambient-glow ambient-glow--c",
+          "right": 471,
+          "w": 440
+        }
+      ],
+      "zeroSizeActions": [],
+      "title": "埃安车控",
+      "screenText": "设置",
+      "tabbarHidden": false
+    },
+    "obd": {
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "scrollHeight": 1072,
+      "overflow": [
+        {
+          "cls": "ambient-glow ambient-glow--b",
+          "right": 590,
+          "w": 360
+        },
+        {
+          "cls": "ambient-glow ambient-glow--c",
+          "right": 471,
+          "w": 440
+        }
+      ],
+      "zeroSizeActions": [],
+      "title": "埃安车控",
+      "screenText": "OBD 诊断",
+      "tabbarHidden": true
+    }
+  },
+  "errors": [],
+  "consoleErrors": []
+}
